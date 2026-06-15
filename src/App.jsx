@@ -97,10 +97,10 @@ const PROJECTS = [
     icon: <LineChart size={28} strokeWidth={1.5} />,
     color: '#10b981',
     glow: 'rgba(16, 185, 129, 0.35)',
-    status: 'Live Locally',
-    statusClass: 'local',
+    status: 'Live',
+    statusClass: 'live',
     category: 'Analytics',
-    url: 'http://localhost:8000'
+    url: 'https://pricechartaicollective.netlify.app/'
   },
   {
     id: 'file-converter',
