@@ -121,10 +121,10 @@ const PROJECTS = [
     icon: <FileText size={28} strokeWidth={1.5} />,
     color: '#f43f5e',
     glow: 'rgba(244, 63, 94, 0.35)',
-    status: 'Live Locally',
-    statusClass: 'local',
+    status: 'Live',
+    statusClass: 'live',
     category: 'Strategy',
-    url: 'http://localhost:8080'
+    url: 'https://aicollectiveform.netlify.app/'
   }
 ];
 
