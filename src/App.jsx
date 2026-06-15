@@ -112,7 +112,7 @@ const PROJECTS = [
     status: 'Live',
     statusClass: 'live',
     category: 'Tools',
-    url: '#'
+    url: 'https://universalconverteraicollective.netlify.app/'
   },
   {
     id: 'production-spec-sheet',
@@ -717,8 +717,7 @@ function App() {
             </div>
           ) : (
             filteredProjects.map(project => {
-              const isDisabled = project.url === '#' && project.id !== 'file-converter';
-              const isConverterCard = project.id === 'file-converter';
+              const isDisabled = project.url === '#';
               return (
                 <a
                   key={project.id}
@@ -728,13 +727,10 @@ function App() {
                     '--card-color': project.color,
                     '--card-glow': project.glow
                   }}
-                  target={(project.url.startsWith('http') && !isConverterCard) ? '_blank' : undefined}
-                  rel={(project.url.startsWith('http') && !isConverterCard) ? 'noopener noreferrer' : undefined}
+                  target={project.url.startsWith('http') ? '_blank' : undefined}
+                  rel={project.url.startsWith('http') ? 'noopener noreferrer' : undefined}
                   onClick={e => {
-                    if (isConverterCard) {
-                      e.preventDefault();
-                      setView('converter');
-                    } else if (isDisabled) {
+                    if (isDisabled) {
                       e.preventDefault();
                     }
                   }}
