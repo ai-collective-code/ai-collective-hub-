@@ -109,8 +109,8 @@ const PROJECTS = [
     icon: <RefreshCcw size={28} strokeWidth={1.5} />,
     color: '#8b5cf6',
     glow: 'rgba(139, 92, 246, 0.35)',
-    status: 'Live Locally',
-    statusClass: 'local',
+    status: 'Live',
+    statusClass: 'live',
     category: 'Tools',
     url: '#'
   },
